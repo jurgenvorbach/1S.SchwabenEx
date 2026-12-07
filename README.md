@@ -66,6 +66,9 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 ### 1850
 * Lohengrin ist eine romantische Oper in drei Akten des deutschen Komponisten Richard Wagner. Sie spielt vor einem historischen Hintergrund (Brabant in der ersten Hälfte des 10. Jahrhunderts). Die Uraufführung fand am 28. August 1850 im Großherzoglichen Hoftheater in Weimar unter der Leitung von Franz Liszt statt, die Titelpartie sang Karl Beck.[1][2][3] Das vom Komponisten verfasste Libretto basiert auf dem Sagenkreis um Lohengrin und Elsa, der in verschiedenen Fassungen überliefert ist.
 * Die meisten Übereinstimmungen bestehen zur 542. der Deutschen Sagen der Brüder Grimm (Lohengrin zu Brabant)[4] sowie zur Prosa-Nacherzählung in C. T. L.
+
+  _„Ob Ost, ob West, das gelte allen gleich. Was deutsches Land ist, stelle Kampfesscharen.
+Dann schmäht wohl niemand mehr das deutsche Reich.“_
   
 ### 1618-48
 * Versuch einende Tourismus Booms 
