@@ -125,6 +125,12 @@ Dann schmäht wohl niemand mehr das deutsche Reich.“_
 
 ## BC
 
+### 1332BC Tutankhamun
+* Tutankhamun[a] or Tutankhamen[b] (Ancient Egyptian: twt-ꜥnḫ-jmn; c. 1332 BC - c. 1323 BC), born Tutankhaten, was the third to last pharaoh of the 18th Dynasty of ancient Egypt, who ruled from around 1332 - 1323 BC, dying around the age of 19. His administration implemented the restoration of traditional polytheistic form of ancient Egyptian religion, undoing a previous shift to the religion known as Atenism. Tutankhamun's tomb door proclaims his devotion to the ancient Egyptian gods.
+
+
+
+
 ### Babylon Tower 
 * The biblical story of the Tower of Babel[a] is an origin myth and parable recorded in Genesis 11 (chapter 11 of the Book of Genesis) meant to explain the existence of different languages and cultures.
  - According to the story, a united human race speaking a single language migrates to Shinar (Lower Mesopotamia),[b] where they agree to build a great city with a tower that would reach the sky. Yahweh, observing these efforts and remarking on humanity's power in unity, confounds their speech so that they can no longer understand each other and scatters them around the world, leaving the city unfinished.
