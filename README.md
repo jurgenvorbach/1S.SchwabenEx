@@ -59,7 +59,14 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
  
 ### 1916-18
 * 1. dt Tourismuswelle
+ 
+### 1882
+* Parsifal dont la première représentation eut lieu en en 1882.
 
+### 1850
+* Lohengrin ist eine romantische Oper in drei Akten des deutschen Komponisten Richard Wagner. Sie spielt vor einem historischen Hintergrund (Brabant in der ersten Hälfte des 10. Jahrhunderts). Die Uraufführung fand am 28. August 1850 im Großherzoglichen Hoftheater in Weimar unter der Leitung von Franz Liszt statt, die Titelpartie sang Karl Beck.[1][2][3] Das vom Komponisten verfasste Libretto basiert auf dem Sagenkreis um Lohengrin und Elsa, der in verschiedenen Fassungen überliefert ist.
+* Die meisten Übereinstimmungen bestehen zur 542. der Deutschen Sagen der Brüder Grimm (Lohengrin zu Brabant)[4] sowie zur Prosa-Nacherzählung in C. T. L.
+  
 ### 1618-48
 * Versuch einende Tourismus Booms 
 
