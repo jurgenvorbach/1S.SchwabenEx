@@ -32,7 +32,7 @@ Schwaben im Ausland , historically
 
 
 ### 2021 Stuttgart 
-* wer bei Apple arbeiten möchte muss ein MacBook erstehen !
+* _“..wer bei Apple arbeiten möchte muss ein MacBook erstehen !“_
 
 ### 2018 Italia 
 * Ponte Morandi (English: Morandi Bridge), officially Viadotto Polcevera (English: Polcevera Viaduct),[1] was a road viaduct in Genoa, Liguria, Italy, constructed between 1963 and 1967 along the A10 motorway over the Polcevera River, from which it derived its official name. It connected Genoa's Sampierdarena and Cornigliano districts across the Polcevera Valley. The bridge was widely called "Ponte Morandi" after its structural designer, engineer Riccardo Morandi.
@@ -46,7 +46,12 @@ The remains of the original bridge were demolished in June 2019. The replacement
 ### 2005 Germania 
 * Thales and Mystery
 
+### 2002 GoPro 
+* GoPro, Inc. (marketed as GoPro or as goPRO) is an American technology company founded in 2002 by Nick Woodman that went public in 2014 on the Nasdaq stock exchange under the ticker GPRO. It manufactures action cameras and develops its own mobile apps and video-editing software. GoPro cameras are widely used for adventure sports, travel recording, and outdoor activities. Founded as Woodman Labs, Inc, the company is based in San Mateo, California.
+
+
 ### 2001 
+
 
 ### 1998 Germania 
 * A can Tell
@@ -97,7 +102,10 @@ Dann schmäht wohl niemand mehr das deutsche Reich.“_
 * Das Nibelungenlied ist ein mittelalterliches Heldenepos. Der heute bekannte Text wurde zu Beginn des 13. Jahrhunderts auf Mittelhochdeutsch niedergeschrieben.[1] Der zur Nibelungensage gehörende Stoff ist jedoch wesentlich älter.
 * Das Nibelungenlied galt im 19. und 20. Jahrhundert als Nationalepos der Deutschen, wobei Siegfried der Drachentöter als deutscher Nationalheld angesehen wurde.
 * * Siegfried (in nordischen Sagen auch Sigurd) ist eine Figur verschiedener germanischer Sagenkreise, insbesondere der Nibelungensage. Wesentliche Elemente der Siegfried-Gestalt sind übermenschliche Kräfte, großer Mut und große Tapferkeit, die Tötung eines Drachen, mit der in einigen Fassungen die Gewinnung eines großen Schatzes verbunden ist (hauptsächlich in nordischen, aber z. B. nicht im Nibelungenlied, in dem Horterwerb und Drachenkampf verschiedene Abenteuer sind) und seine Ermordung (im Nibelungenlied durch Hagen von Tronje, in einigen nordischen Überlieferungen durch Gottorm). Die Biographie des Helden, sowohl seine Herkunft als auch der weitere Verlauf seines Lebens wird von den einzelnen Dichtungen sehr verschieden dargestellt. Auch die Gründe für seine Ermordung, der Ort des Mordes und die von ihm benutzten magischen Requisiten werden unterschiedlich angegeben (so benutzt er nur im Nibelungenlied einen Tarnmantel, die sogenannte ‚Tarnkappe‘).
-  
+
+### 1100 Islandia 
+* Skyr 
+
 ### die eiligen Märchen der Christen
 
 
