@@ -51,6 +51,14 @@ The remains of the original bridge were demolished in June 2019. The replacement
 * In 2011 the AVCHD specification was amended to include 1080-line 50-frame/s and 60-frame/s modes (AVCHD Progressive) and stereoscopic video (AVCHD 3D). The new video modes require double the data rate of previous modes.
   * AVCHD and its logo are trademarks of Sony and Panasonic.
 
+<table>
+<tr><td>
+ <img src="000.images/IMG_7778.PNG" alt="image"/> 
+</td></tr>  
+</table>
+
+
+
 ### 2005 Germania 
 * Thales and Mystery
 
