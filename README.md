@@ -7,10 +7,25 @@ Schwaben im Ausland , historically
   Swabian culture retains many elements common to Alemannic tradition, notably the carnival traditions forming the Swabian-Alemannic Fastnacht.[citation needed ]
 *[from wiki](https://en.wikipedia.org/wiki/Swabians)
 
+<hr/>
+
+
+## AH
+
+### openAI
+
+### instagram 
+
+### Facebook 
+
+### google
+
+### Colonia dignidad (don’t be evil)
+
+### DDR
 
 <hr/>
 
-## AH
 
 ### 2021 Stuttgart 
 * wer bei Apple arbeiten möchte muss ein MacBook erstehen !
@@ -81,7 +96,7 @@ Dann schmäht wohl niemand mehr das deutsche Reich.“_
 ### die eiligen Märchen der Christen
 
 
-### ca. 0020 +zigung
+### ca. 0020AC +zigung
 * IN RIchtung
 
 
