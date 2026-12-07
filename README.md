@@ -53,7 +53,7 @@ The remains of the original bridge were demolished in June 2019. The replacement
 
 <table>
 <tr><td>
- <img src="000.images/IMG_7778.PNG" alt="image"/> 
+ <img src="000.images/IMG_7778.jpeg" alt="image"/> 
 </td></tr>  
 </table>
 
