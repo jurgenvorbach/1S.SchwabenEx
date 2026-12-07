@@ -75,6 +75,8 @@ Dann schmäht wohl niemand mehr das deutsche Reich.“_
 
 ### 1200 Niebelungen
 * Das Nibelungenlied ist ein mittelalterliches Heldenepos. Der heute bekannte Text wurde zu Beginn des 13. Jahrhunderts auf Mittelhochdeutsch niedergeschrieben.[1] Der zur Nibelungensage gehörende Stoff ist jedoch wesentlich älter.
+* Das Nibelungenlied galt im 19. und 20. Jahrhundert als Nationalepos der Deutschen, wobei Siegfried der Drachentöter als deutscher Nationalheld angesehen wurde.
+* * Siegfried (in nordischen Sagen auch Sigurd) ist eine Figur verschiedener germanischer Sagenkreise, insbesondere der Nibelungensage. Wesentliche Elemente der Siegfried-Gestalt sind übermenschliche Kräfte, großer Mut und große Tapferkeit, die Tötung eines Drachen, mit der in einigen Fassungen die Gewinnung eines großen Schatzes verbunden ist (hauptsächlich in nordischen, aber z. B. nicht im Nibelungenlied, in dem Horterwerb und Drachenkampf verschiedene Abenteuer sind) und seine Ermordung (im Nibelungenlied durch Hagen von Tronje, in einigen nordischen Überlieferungen durch Gottorm). Die Biographie des Helden, sowohl seine Herkunft als auch der weitere Verlauf seines Lebens wird von den einzelnen Dichtungen sehr verschieden dargestellt. Auch die Gründe für seine Ermordung, der Ort des Mordes und die von ihm benutzten magischen Requisiten werden unterschiedlich angegeben (so benutzt er nur im Nibelungenlied einen Tarnmantel, die sogenannte ‚Tarnkappe‘).
   
 ### die eiligen Märchen der Christen
 
