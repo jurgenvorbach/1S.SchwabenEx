@@ -89,7 +89,8 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 ### 1945
 
 <hr/>
-
+= ===== ===== ===== ===== ===== < AH 1945 AC > ===== ===== ===== ===== ===== =
+  
 ## AC
 
 * The Bible is an anthology of religious texts that are central to Judaism and Christianity, and important in other Abrahamic religions such as Islam. The texts include instructions, stories, poetry, letters, prophecies, and other genres. The religious texts, or scriptures, were compiled by different religious communities into various official collections, called biblical canons. Believers generally consider the Bible to be a product of divine inspiration, but the way they understand what that means and how they interpret the text varies.
@@ -131,7 +132,7 @@ Dann schmäht wohl niemand mehr das deutsche Reich.“_
 
 <hr/>
 
-== ===== ===== ===== ===== ===== <AC 0000 BC> ===== ===== ===== ===== ===== ==
+= ===== ===== ===== ===== ===== <AC 0000 BC> ===== ===== ===== ===== ===== =
 
 ## BC
 
