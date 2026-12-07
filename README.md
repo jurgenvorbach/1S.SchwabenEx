@@ -43,6 +43,14 @@ The remains of the original bridge were demolished in June 2019. The replacement
 ### 2014 Germania
 * T.E.Solutions 
 
+### 2006 AVCHD
+* AVCHD (Advanced Video Coding High Definition)[1] is a file-based format for the digital recording and playback of high-definition video. It is H.264 and Dolby AC-3 packaged into the MPEG transport stream, with a set of constraints designed around camcorders.
+  * AVCHD logo
+* Developed jointly by Sony and Panasonic, the format was introduced in 2006 primarily for use in high definition consumer camcorders.[citation needed ] Related specifications include the professional variants AVCCAM and NXCAM.
+* Favorable comparisons of AVCHD against HDV and XDCAM EX[2][3] solidified perception of AVCHD as a format acceptable for professional use. Both Panasonic and Sony released the first consumer AVCHD camcorders in spring of 2007.[4] Panasonic released the first AVCHD camcorder aimed at the professional market in 2008, though it was nothing more than the (by then discontinued) FLASH card consumer model rebadged with a different model number.
+* In 2011 the AVCHD specification was amended to include 1080-line 50-frame/s and 60-frame/s modes (AVCHD Progressive) and stereoscopic video (AVCHD 3D). The new video modes require double the data rate of previous modes.
+  * AVCHD and its logo are trademarks of Sony and Panasonic.
+
 ### 2005 Germania 
 * Thales and Mystery
 
