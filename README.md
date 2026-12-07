@@ -1,22 +1,38 @@
 # 1S.SchwabenEx
 Schwaben im Ausland , historically 
 
+* Swabians (German: Schwaben pronounced [ˈʃvaːbn̩] ⓘ, singular Schwabe) are a German ethnographic group native to the region of Swabia, which is mostly divided between the modern states of Baden-Württemberg and Bavaria, in southwestern Germany.
+* The name is ultimately derived from the medieval Duchy of Swabia, one of the German stem duchies, representing the territory of Alemannia, whose Germanic inhabitants were interchangeably called Alemanni or Suebi. This territory would include all of the Alemannic German area, but the modern concept of Swabia is more restricted, due to the collapse of the duchy of Swabia in the 13th century. Swabia as understood in modern ethnography roughly coincides with the Swabian Circle of the Holy Roman Empire as it stood during the Early Modern period.
+* Swabian culture, as distinct from its Alemannic neighbours, evolved in the later medieval and early modern period. After the disintegration of the Duchy of Swabia, a Swabian cultural identity and sense of cultural unity survived, expressed in the formation of the Swabian League of Cities in the 14th century, the Swabian League of 1488, and the establishment of the Swabian Circle in 1512. During this time, a division of culture and identity developed between Swabia and both the Margraviate of Baden to the west and the Swiss Confederacy to the south.[citation needed ]
+  Swabian culture retains many elements common to Alemannic tradition, notably the carnival traditions forming the Swabian-Alemannic Fastnacht.[citation needed ]
+*[from wiki](https://en.wikipedia.org/wiki/Swabians)
+
+
 ## AH
 
+### 2019 BRASIL
+* tüv Süd hilft sofort:
+* Mehr als sieben Jahre nach dem Dammbruch in Brasilien mit 270 Toten laufen die Ermittlungen in Deutschland schleppend. Die Staatsanwaltschaft München will nach Informationen von NDR, WDR und SZ frühestens Ende 2026 über eine Anklage entscheiden.
+Von Martin Kaul, WDR, Nils Naber und Stella Peters, NDR
+Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gingen um die Welt: Als 2019 in Brasilien ein Damm brach, tötete eine Lawine aus giftigem Schlamm aus einer Eisenerzmine 270 Menschen, zerstörte Häuser und verursachte ein Umweltdesaster.Die Stabilitätserklärung für den gebrochenen Damm hatten nur wenige Monate zuvor Fachleute einer brasilianischen Tochterfirma der TÜV SÜD AG ausgestellt. Sitz der Konzernzentrale: München.Darum reichten Opfervertreter bereits 2019 eine Strafanzeige gegen einen deutschen TÜV-SÜD-Manager bei der Staatsanwaltschaft München wegen fahrlässiger Tötung ein. Dabei lieferten sie den deutschen Ermittlern zahlreiche offenbar belastende Indizien mit. Die Staatsanwaltschaft sollte zudem prüfen, ob die Aufsicht im Mutterkonzern versagt hatte - in Deutschland keine Straftat, sondern eine Ordnungswidrigkeit, für die Bußgelder verhängt werden können.
 
-### Thailand 
+* Der Dammbruch von Brumadinho war ein Schlammlawinen-Unglück in der brasilianischen Kleinstadt Brumadinho nahe Belo Horizonte im Bundesstaat Minas Gerais am 25. Januar 2019. Die Schlammlawine mit 11,7 Millionen Kubikmetern aus dem geborstenen Absetzbecken einer Eisenerzmine zerstörte Gebäude und Einrichtungen auf dem Minengelände sowie Häuser in Siedlungen nahe der Stadt[1] und tötete mindestens 270 Menschen (Stand September 2021). Das Ökosystem des Flusses Paraopeba, in den die Schlammlawine floss, galt als zerstört.[2] Im Juli 2019 verurteilte ein Gericht den Minenbetreiber Vale, für alle Schäden der Katastrophe aufzukommen.
+
+### 2014 Thailand 
  * Deutsche Welle an Stränden
+ * bsoch hilft sofort:
+ * On 26 December 2004, at 07:58:53 local time (UTC+7), a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake, was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas.
+
    
 ### BRASIL 
- * da kann kein Dammbruch halten
-   
+ * da kann kein Dammbruch halten 
 ### 1945
 
 ### die eiligen Märchen der Christen
 
 ## AC
 
-### 33,36,39-45
+### 1933,36,39-45
 * 2. dt Tourismuswelle
  
 ### 1916-18
