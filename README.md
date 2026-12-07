@@ -8,6 +8,8 @@ Schwaben im Ausland , historically
 *[from wiki](https://en.wikipedia.org/wiki/Swabians)
 
 
+<hr/>
+
 ## AH
 
 ### 2021 Stuttgart 
@@ -42,9 +44,10 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
    
 ### BRASIL 
  * da kann kein Dammbruch halten 
+
 ### 1945
 
-### die eiligen Märchen der Christen
+<hr/>
 
 ## AC
 
@@ -57,8 +60,15 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 ### 1618-48
 * Versuch einende Tourismus Booms 
 
+
+### die eiligen Märchen der Christen
+
 ### ca. 0020 +zigung
 * IN RIchtung
+
+
+<hr/>
+
 ## BC
 
 ### Babylon Tower 
