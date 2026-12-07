@@ -34,17 +34,21 @@ Schwaben im Ausland , historically
 ### 2021 Stuttgart 
 * wer bei Apple arbeiten möchte muss ein MacBook erstehen !
 
-### 2018
+### 2018 Italia 
 * Ponte Morandi (English: Morandi Bridge), officially Viadotto Polcevera (English: Polcevera Viaduct),[1] was a road viaduct in Genoa, Liguria, Italy, constructed between 1963 and 1967 along the A10 motorway over the Polcevera River, from which it derived its official name. It connected Genoa's Sampierdarena and Cornigliano districts across the Polcevera Valley. The bridge was widely called "Ponte Morandi" after its structural designer, engineer Riccardo Morandi.
 * On 14 August 2018, a 210-metre (690 ft) section of the viaduct collapsed during a rainstorm, resulting in the deaths of 43 people. The collapse led to a year-long state of emergency in the Liguria region, extensive analysis of the structural failure,[3] and widely varying assignment of responsibility.
 
 The remains of the original bridge were demolished in June 2019. The replacement bridge, the Genoa-Saint George Bridge was inaugurated a year later.
 
+### 2014 Germania
+* T.E.Solutions 
 
-### 2005
+### 2005 Germania 
 * Thales and Mystery
-  
-### 1996
+
+### 2001 
+
+### 1998 Germania 
 * A can Tell
   
 ### 2019 BRASIL
@@ -56,13 +60,10 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 * Der Dammbruch von Brumadinho war ein Schlammlawinen-Unglück in der brasilianischen Kleinstadt Brumadinho nahe Belo Horizonte im Bundesstaat Minas Gerais am 25. Januar 2019. Die Schlammlawine mit 11,7 Millionen Kubikmetern aus dem geborstenen Absetzbecken einer Eisenerzmine zerstörte Gebäude und Einrichtungen auf dem Minengelände sowie Häuser in Siedlungen nahe der Stadt[1] und tötete mindestens 270 Menschen (Stand September 2021). Das Ökosystem des Flusses Paraopeba, in den die Schlammlawine floss, galt als zerstört.[2] Im Juli 2019 verurteilte ein Gericht den Minenbetreiber Vale, für alle Schäden der Katastrophe aufzukommen.
 
 ### 2014 Thailand 
- * Deutsche Welle an Stränden
- * bsoch hilft sofort:
+ * Deutsche Tourismus Welle an Stränden
+ * _bosch hilft sofort:_
  * On 26 December 2004, at 07:58:53 local time (UTC+7), a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake, was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas.
 
-   
-### BRASIL 
- * da kann kein Dammbruch halten 
 
 ### 1945
 
@@ -70,27 +71,27 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 
 ## AC
 
-* The Bible[b] is an anthology of religious texts that are central to Judaism and Christianity, and important in other Abrahamic religions such as Islam. The texts include instructions, stories, poetry, letters, prophecies, and other genres. The religious texts, or scriptures, were compiled by different religious communities into various official collections, called biblical canons. Believers generally consider the Bible to be a product of divine inspiration, but the way they understand what that means and how they interpret the text varies.
+* The Bible is an anthology of religious texts that are central to Judaism and Christianity, and important in other Abrahamic religions such as Islam. The texts include instructions, stories, poetry, letters, prophecies, and other genres. The religious texts, or scriptures, were compiled by different religious communities into various official collections, called biblical canons. Believers generally consider the Bible to be a product of divine inspiration, but the way they understand what that means and how they interpret the text varies.
 
 
 ### 1933,36,39-45
-* 2. dt Tourismuswelle
+* :2. dt Tourismuswelle
  
 ### 1916-18
-* 1. dt Tourismuswelle
+* :1. dt Tourismuswelle
  
 ### 1882
 * Parsifal dont la première représentation eut lieu en en 1882.
 
 ### 1850
-* Lohengrin ist eine romantische Oper in drei Akten des deutschen Komponisten Richard Wagner. Sie spielt vor einem historischen Hintergrund (Brabant in der ersten Hälfte des 10. Jahrhunderts). Die Uraufführung fand am 28. August 1850 im Großherzoglichen Hoftheater in Weimar unter der Leitung von Franz Liszt statt, die Titelpartie sang Karl Beck.[1][2][3] Das vom Komponisten verfasste Libretto basiert auf dem Sagenkreis um Lohengrin und Elsa, der in verschiedenen Fassungen überliefert ist.
-* Die meisten Übereinstimmungen bestehen zur 542. der Deutschen Sagen der Brüder Grimm (Lohengrin zu Brabant)[4] sowie zur Prosa-Nacherzählung in C. T. L.
+* Lohengrin ist eine romantische Oper in drei Akten des deutschen Komponisten Richard Wagner. Sie spielt vor einem historischen Hintergrund (Brabant in der ersten Hälfte des 10. Jahrhunderts). Die Uraufführung fand am 28. August 1850 im Großherzoglichen Hoftheater in Weimar unter der Leitung von Franz Liszt statt, die Titelpartie sang Karl Beck. Das vom Komponisten verfasste Libretto basiert auf dem Sagenkreis um Lohengrin und Elsa, der in verschiedenen Fassungen überliefert ist.
+* Die meisten Übereinstimmungen bestehen zur 542. der Deutschen Sagen der Brüder Grimm (Lohengrin zu Brabant) sowie zur Prosa-Nacherzählung in C. T. L.
 
   _„Ob Ost, ob West, das gelte allen gleich. Was deutsches Land ist, stelle Kampfesscharen.
 Dann schmäht wohl niemand mehr das deutsche Reich.“_
   
 ### 1618-48
-* Versuch einende Tourismus Booms 
+* Versuch einens Tourismus Booms in ferne Länder 
 
 ### 1200 Niebelungen
 * Das Nibelungenlied ist ein mittelalterliches Heldenepos. Der heute bekannte Text wurde zu Beginn des 13. Jahrhunderts auf Mittelhochdeutsch niedergeschrieben.[1] Der zur Nibelungensage gehörende Stoff ist jedoch wesentlich älter.
