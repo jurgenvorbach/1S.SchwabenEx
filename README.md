@@ -51,6 +51,9 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 
 ## AC
 
+* The Bible[b] is an anthology of religious texts that are central to Judaism and Christianity, and important in other Abrahamic religions such as Islam. The texts include instructions, stories, poetry, letters, prophecies, and other genres. The religious texts, or scriptures, were compiled by different religious communities into various official collections, called biblical canons. Believers generally consider the Bible to be a product of divine inspiration, but the way they understand what that means and how they interpret the text varies.
+
+
 ### 1933,36,39-45
 * 2. dt Tourismuswelle
  
@@ -75,3 +78,5 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 * The biblical story of the Tower of Babel[a] is an origin myth and parable recorded in Genesis 11 (chapter 11 of the Book of Genesis) meant to explain the existence of different languages and cultures.
  - According to the story, a united human race speaking a single language migrates to Shinar (Lower Mesopotamia),[b] where they agree to build a great city with a tower that would reach the sky. Yahweh, observing these efforts and remarking on humanity's power in unity, confounds their speech so that they can no longer understand each other and scatters them around the world, leaving the city unfinished.
  - Modern scholars have commonly associated the Tower of Babel with known historical structures and accounts, particularly from ancient Mesopotamia. The most widely attributed inspiration is Etemenanki, a ziggurat dedicated to the god Marduk in Babylon,[6] which in Hebrew was called Babel.[7] A similar story is also found in the ancient Sumerian legend, Enmerkar and the Lord of Aratta, which describes events and locations in southern Mesopotamia.
+* The Hebrew Bible, originally written in Hebrew, with some parts in Aramaic, is divided into three sections: the Torah ("Teaching"), Nevi'im ("Prophets") and Ketuvim ("Writings"). The acronym Tanakh (Hebrew: תָּנָ״ךְ‎, romanized: Tanaḵ) is an alternate term for the Hebrew Bible. The Masoretic Text, a medieval edition of the Tanakh, is considered the authoritative text of the Hebrew Bible by all branches of modern Rabbinic Judaism. The oldest parts of the Bible may be as early as c. 1200 BCE.
+* The Christian Bible is divided into the Old Testament and the New Testament. The Old Testament is a reorganization of the books of the Hebrew Bible and the deuterocanonical books,[c] derived from historical editions of those texts. Christianity began as an outgrowth of Second Temple Judaism and the early Church continued the Jewish tradition of writing and incorporating what it saw as inspired, authoritative religious books. The gospels, which are narratives about the life and teachings of Jesus, along with the Pauline epistles and other texts quickly coalesced into the New Testament, originally written in Koine Greek, mostly in the 1st century CE.
