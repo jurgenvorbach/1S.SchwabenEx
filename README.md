@@ -16,9 +16,13 @@ Schwaben im Ausland , historically
 
 ### instagram 
 
-### Facebook 
+### facebook 
 
 ### google
+
+### usoft
+
+### ibm 
 
 ### Colonia dignidad (don’t be evil)
 
