@@ -10,6 +10,22 @@ Schwaben im Ausland , historically
 
 ## AH
 
+### 2021 Stuttgart 
+* wer bei Apple arbeiten möchte muss ein MacBook erstehen !
+
+### 2018
+* Ponte Morandi (English: Morandi Bridge), officially Viadotto Polcevera (English: Polcevera Viaduct),[1] was a road viaduct in Genoa, Liguria, Italy, constructed between 1963 and 1967 along the A10 motorway over the Polcevera River, from which it derived its official name. It connected Genoa's Sampierdarena and Cornigliano districts across the Polcevera Valley. The bridge was widely called "Ponte Morandi" after its structural designer, engineer Riccardo Morandi.
+* On 14 August 2018, a 210-metre (690 ft) section of the viaduct collapsed during a rainstorm, resulting in the deaths of 43 people. The collapse led to a year-long state of emergency in the Liguria region, extensive analysis of the structural failure,[3] and widely varying assignment of responsibility.
+
+The remains of the original bridge were demolished in June 2019. The replacement bridge, the Genoa-Saint George Bridge was inaugurated a year later.
+
+
+### 2005
+* Thales and Mystery
+  
+### 1996
+* A can Tell
+  
 ### 2019 BRASIL
 * tüv Süd hilft sofort:
 * Mehr als sieben Jahre nach dem Dammbruch in Brasilien mit 270 Toten laufen die Ermittlungen in Deutschland schleppend. Die Staatsanwaltschaft München will nach Informationen von NDR, WDR und SZ frühestens Ende 2026 über eine Anklage entscheiden.
