@@ -12,15 +12,23 @@ Schwaben im Ausland , historically
 
 ## AH
 
-### openAI
+### openAI December 8, 2015
+* Founders
+Elon Musk
+Sam Altman
+Ilya Sutskever
+Greg Brockman
+Trevor Blackwell (et al.)[a]
 
-### instagram 
+### instagram  October 6, 2010
 
-### facebook 
+### facebook February 4, 2004
 
-### google
+### google September 4, 1998
 
-### usoft
+### usoft April 4, 1975
+
+### digital research 1974
 
 ### ibm 
 
