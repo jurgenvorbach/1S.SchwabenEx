@@ -18,10 +18,15 @@ Schwaben im Ausland , historically
 ### facebook February 4, 2004
 
 ### google September 4, 1998
+* Founders
+Larry Page
+Sergey Brin
 
 ### usoft April 4, 1975
 
 ### digital research 1974
+* Founder
+Gary Kildall
 
 ### ibm 
 
@@ -105,6 +110,8 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
  * _bosch hilft sofort:_
  * On 26 December 2004, at 07:58:53 local time (UTC+7), a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake, was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas.
 
+### 1961 The Beach Boys
+* The Beach Boys were an American rock band formed in Hawthorne, California, in 1961.
 
 ### 1945
 
