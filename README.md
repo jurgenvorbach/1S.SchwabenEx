@@ -34,11 +34,21 @@ Schwaben im Ausland , historically
 ### 2021 Stuttgart 
 * _“..wer bei Apple arbeiten möchte muss ein MacBook erstehen !“_
 
+### 2018 (Sep 06) Cranberries, Dolores Mary Eileen O'Riordan 
+*   Dolores Mary Eileen O'Riordan (/oʊˈrɪərdən/ oh-REER-dən; 6 September 1971 – 15 January 2018)
+* 
 ### 2018 Italia 
 * Ponte Morandi (English: Morandi Bridge), officially Viadotto Polcevera (English: Polcevera Viaduct),[1] was a road viaduct in Genoa, Liguria, Italy, constructed between 1963 and 1967 along the A10 motorway over the Polcevera River, from which it derived its official name. It connected Genoa's Sampierdarena and Cornigliano districts across the Polcevera Valley. The bridge was widely called "Ponte Morandi" after its structural designer, engineer Riccardo Morandi.
 * On 14 August 2018, a 210-metre (690 ft) section of the viaduct collapsed during a rainstorm, resulting in the deaths of 43 people. The collapse led to a year-long state of emergency in the Liguria region, extensive analysis of the structural failure,[3] and widely varying assignment of responsibility.
 
 The remains of the original bridge were demolished in June 2019. The replacement bridge, the Genoa-Saint George Bridge was inaugurated a year later.
+
+### 2017 (Jul 20) Linkin Park, Chester Charles Bennington
+* Chester Charles Bennington (March 20, 1976 – July 20, 2017) was an American singer and songwriter. Bennington served as the lead vocalist of the American rock band Linkin Park. He was also the lead vocalist of Grey Daze, Dead by Sunrise, and Stone Temple Pilots at various points in his career.
+
+
+
+
 
 ### 2014 Germania
 * T.E.Solutions 
