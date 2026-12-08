@@ -91,7 +91,7 @@ Nick Woodman
 * GoPro, Inc. (marketed as GoPro or as goPRO) is an American technology company founded in 2002 by Nick Woodman that went public in 2014 on the Nasdaq stock exchange under the ticker GPRO. It manufactures action cameras and develops its own mobile apps and video-editing software. GoPro cameras are widely used for adventure sports, travel recording, and outdoor activities. Founded as Woodman Labs, Inc, the company is based in San Mateo, California.
 
 
-### 2001 
+### 2001 ASEL OND
 
 
 ### 1998 Germania 
@@ -110,6 +110,11 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
  * _bosch hilft sofort:_
  * On 26 December 2004, at 07:58:53 local time (UTC+7), a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake, was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas.
 
+### 1996 Nov ASEL
+
+### 1996 Germania
+* 30% der Ingenieure freigesetzt, gute Zeiten schlechte Zeiten
+  
 ### 1961 The Beach Boys
 * The Beach Boys were an American rock band formed in Hawthorne, California, in 1961.
 
