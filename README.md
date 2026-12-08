@@ -12,13 +12,6 @@ Schwaben im Ausland , historically
 
 ## AH
 
-### openAI December 8, 2015
-* Founders
-Elon Musk
-Sam Altman
-Ilya Sutskever
-Greg Brockman
-Trevor Blackwell (et al.)[a]
 
 ### instagram  October 6, 2010
 
@@ -55,6 +48,13 @@ The remains of the original bridge were demolished in June 2019. The replacement
 * Chester Charles Bennington (March 20, 1976 – July 20, 2017) was an American singer and songwriter. Bennington served as the lead vocalist of the American rock band Linkin Park. He was also the lead vocalist of Grey Daze, Dead by Sunrise, and Stone Temple Pilots at various points in his career.
 
 
+### 2015 openAI December 8, 2015
+* Founders
+Elon Musk
+Sam Altman
+Ilya Sutskever
+Greg Brockman
+Trevor Blackwell (et al.)[a]
 
 
 
@@ -81,6 +81,8 @@ The remains of the original bridge were demolished in June 2019. The replacement
 * Thales and Mystery
 
 ### 2002 GoPro 
+* Founder
+Nick Woodman
 * GoPro, Inc. (marketed as GoPro or as goPRO) is an American technology company founded in 2002 by Nick Woodman that went public in 2014 on the Nasdaq stock exchange under the ticker GPRO. It manufactures action cameras and develops its own mobile apps and video-editing software. GoPro cameras are widely used for adventure sports, travel recording, and outdoor activities. Founded as Woodman Labs, Inc, the company is based in San Mateo, California.
 
 
