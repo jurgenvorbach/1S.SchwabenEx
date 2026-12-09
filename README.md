@@ -152,7 +152,11 @@ Dann schmäht wohl niemand mehr das deutsche Reich.“_
 * Fils aîné de Maximilien II de Bavière et de son épouse Marie de Hohenzollern, il est un personnage excentrique dont l'héritage est étroitement lié à l'histoire de l'art et de l'architecture. Il commande notamment la construction de plusieurs châteaux et palais d’envergure, dont le plus célèbre est celui de Neuschwanstein ; il est également le mécène du compositeur Richard Wagner.
   
 ### 1618-48
-* Versuch einens Tourismus Booms in ferne Länder 
+* Versuch einens Tourismus Booms in ferne Länder
+
+### 1210
+* Sources
+littéraires	Parzival (1210) de Wolfram von Eschenbach
 
 ### 1203-1205
 * La Chanson des Nibelungen (en allemand : Nibelungenlied) est une épopée médiévale en moyen haut allemand composée au xiiie siècle. La Chanson des Nibelungen est la version originale germanique d'une légende également attestée en Scandinavie par des contes danois ou islandais. Redécouverte en Allemagne au xviiie siècle, elle y a été considérée durant deux siècles comme une épopée nationale décrivant la construction du pays.
