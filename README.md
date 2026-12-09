@@ -194,7 +194,8 @@ littéraires	Parzival (1210) de Wolfram von Eschenbach
 * Tutankhamun[a] or Tutankhamen[b] (Ancient Egyptian: twt-ꜥnḫ-jmn; c. 1332 BC - c. 1323 BC), born Tutankhaten, was the third to last pharaoh of the 18th Dynasty of ancient Egypt, who ruled from around 1332 - 1323 BC, dying around the age of 19. His administration implemented the restoration of traditional polytheistic form of ancient Egyptian religion, undoing a previous shift to the religion known as Atenism. Tutankhamun's tomb door proclaims his devotion to the ancient Egyptian gods.
 
 
-
+### 2400-2500BC Ra
+* Ra (/rɑː/; Ancient Egyptian: 𓂋𓐰𓂝𓇳, romanized: rꜥ; also transliterated rꜥw, pronounced [ˈɾiːʕuw] ⓘ; cuneiform: 𒊑𒀀 ri-a or 𒊑𒅀ri-ia; Phoenician: 𐤓𐤏,[4] romanized: rʿ) or Re (Coptic: ⲣⲏ, romanized: Rē) was the ancient Egyptian deity of the Sun. By the Fifth Dynasty, in the 25th and 24th centuries BC, Ra had become one of the most important gods in ancient Egyptian religion, identified primarily with the noon-day Sun. Ra ruled in all parts of the created world: the sky, the Earth, and the Duat (underworld).[5] He was believed to have ruled as the second pharaoh of Ancient Egypt, succeeding Ptah.[6] He was the god of the Sun, order, kings and the sky.
 
 ### Babylon Tower 
 * The biblical story of the Tower of Babel[a] is an origin myth and parable recorded in Genesis 11 (chapter 11 of the Book of Genesis) meant to explain the existence of different languages and cultures.
