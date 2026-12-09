@@ -13,20 +13,6 @@ Schwaben im Ausland , historically
 ## AH
 
 
-### instagram  October 6, 2010
-
-### facebook February 4, 2004
-
-### google September 4, 1998
-* Founders
-Larry Page
-Sergey Brin
-
-### usoft April 4, 1975
-
-### digital research 1974
-* Founder
-Gary Kildall
 
 ### ibm 
 
@@ -65,6 +51,9 @@ Trevor Blackwell (et al.)[a]
 ### 2014 Germania
 * T.E.Solutions 
 
+### 2010 instagram  ,October 6
+
+
 ### 2006 AVCHD
 * AVCHD (Advanced Video Coding High Definition)[1] is a file-based format for the digital recording and playback of high-definition video. It is H.264 and Dolby AC-3 packaged into the MPEG transport stream, with a set of constraints designed around camcorders.
   * AVCHD logo
@@ -84,6 +73,8 @@ Trevor Blackwell (et al.)[a]
 ### 2005 Germania 
 * Thales and Mystery
 
+### 2004 facebook February 4, 2004
+
 ### 2002 GoPro 
 * Founder
 Nick Woodman
@@ -93,8 +84,6 @@ Nick Woodman
 ### 2001 ASEL OND
 
 
-### 1998 Germania 
-* A can Tell
   
 ### 2019 BRASIL
 * tüv Süd hilft sofort:
@@ -109,6 +98,12 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
  * _bosch hilft sofort:_
  * On 26 December 2004, at 07:58:53 local time (UTC+7), a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake, was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas.
 
+### 1998 google ,September 4
+* Founders
+Larry Page
+Sergey Brin
+
+
 ### 1996 Nov ASEL
 
 ### 1996 Germania
@@ -116,6 +111,12 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 
 ### 1979 Dino Ferrari Grand Prix
 * The 1979 Dino Ferrari Grand Prix was a non-championship Formula One motor race held at the Autodromo Dino Ferrari, Imola on 16 September 1979.
+
+### 1975 usoft ,April 4
+
+### 1974 digital research
+* Founder
+Gary Kildall
 
 ### 1961 The Beach Boys
 * The Beach Boys were an American rock band formed in Hawthorne, California, in 1961.
@@ -194,7 +195,7 @@ littéraires	Parzival (1210) de Wolfram von Eschenbach
 * Tutankhamun[a] or Tutankhamen[b] (Ancient Egyptian: twt-ꜥnḫ-jmn; c. 1332 BC - c. 1323 BC), born Tutankhaten, was the third to last pharaoh of the 18th Dynasty of ancient Egypt, who ruled from around 1332 - 1323 BC, dying around the age of 19. His administration implemented the restoration of traditional polytheistic form of ancient Egyptian religion, undoing a previous shift to the religion known as Atenism. Tutankhamun's tomb door proclaims his devotion to the ancient Egyptian gods.
 
 
-### 2400-2500BC Ra
+### 2500-2400BC Ra
 * Ra (/rɑː/; Ancient Egyptian: 𓂋𓐰𓂝𓇳, romanized: rꜥ; also transliterated rꜥw, pronounced [ˈɾiːʕuw] ⓘ; cuneiform: 𒊑𒀀 ri-a or 𒊑𒅀ri-ia; Phoenician: 𐤓𐤏,[4] romanized: rʿ) or Re (Coptic: ⲣⲏ, romanized: Rē) was the ancient Egyptian deity of the Sun. By the Fifth Dynasty, in the 25th and 24th centuries BC, Ra had become one of the most important gods in ancient Egyptian religion, identified primarily with the noon-day Sun. Ra ruled in all parts of the created world: the sky, the Earth, and the Duat (underworld).[5] He was believed to have ruled as the second pharaoh of Ancient Egypt, succeeding Ptah.[6] He was the god of the Sun, order, kings and the sky.
 
 ### Babylon Tower 
