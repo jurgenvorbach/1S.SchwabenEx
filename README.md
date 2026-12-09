@@ -157,6 +157,7 @@ Dann schmäht wohl niemand mehr das deutsche Reich.“_
 ### 1210
 * Sources
 littéraires	Parzival (1210) de Wolfram von Eschenbach
+* Le Parzival de Wolfram von Eschenbach est une épopée en vers de la littérature courtoise en moyen haut-allemand, dont on pense qu’il a été composé au cours de la première décennie du xiiie siècle. L'œuvre, qui comporte environ 25 000 vers, est directement inspirée du Perceval ou le Conte du Graal de Chrétien de Troyes, écrit à la fin du siècle précédent.
 
 ### 1203-1205
 * La Chanson des Nibelungen (en allemand : Nibelungenlied) est une épopée médiévale en moyen haut allemand composée au xiiie siècle. La Chanson des Nibelungen est la version originale germanique d'une légende également attestée en Scandinavie par des contes danois ou islandais. Redécouverte en Allemagne au xviiie siècle, elle y a été considérée durant deux siècles comme une épopée nationale décrivant la construction du pays.
