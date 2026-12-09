@@ -113,7 +113,10 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 
 ### 1996 Germania
 * 30% der Ingenieure freigesetzt, gute Zeiten schlechte Zeiten
-  
+
+### 1979 Dino Ferrari Grand Prix
+* The 1979 Dino Ferrari Grand Prix was a non-championship Formula One motor race held at the Autodromo Dino Ferrari, Imola on 16 September 1979.
+
 ### 1961 The Beach Boys
 * The Beach Boys were an American rock band formed in Hawthorne, California, in 1961.
 
@@ -133,6 +136,10 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 ### 1916-18
 * :1. dt Tourismuswelle
 
+
+### 1898
+* Enzo Anselmo Giuseppe Maria Ferrari (/fəˈrɑːri/; Italian: [ˈɛntso anˈsɛlmo ferˈraːri]; 18 February 1898 – 14 August 1988) was an Italian racing driver and entrepreneur, the founder of Scuderia Ferrari in Grand Prix motor racing, and subsequently of the Ferrari automobile marque. Under his leadership in Formula One, Ferrari won nine World Drivers' Championships and eight World Constructors' Championships during his lifetime.
+  
 ### 1882
 * Parsifal dont la première représentation eut lieu en en 1882.
 * Parsifal est un « festival scénique sacré » (en allemand : Bühnenweihfestspiel, selon l'appellation de Wagner) en trois actes de Richard Wagner créé le 26 juillet 1882[1] lors du second festival de Bayreuth. Il se fonde sur Perceval ou le Conte du Graal de Chrétien de Troyes ainsi que l’épopée médiévale Parzival de Wolfram von Eschenbach.
