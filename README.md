@@ -132,9 +132,13 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
  
 ### 1916-18
 * :1. dt Tourismuswelle
- 
+
 ### 1882
 * Parsifal dont la première représentation eut lieu en en 1882.
+* Parsifal est un « festival scénique sacré » (en allemand : Bühnenweihfestspiel, selon l'appellation de Wagner) en trois actes de Richard Wagner créé le 26 juillet 1882[1] lors du second festival de Bayreuth. Il se fonde sur Perceval ou le Conte du Graal de Chrétien de Troyes ainsi que l’épopée médiévale Parzival de Wolfram von Eschenbach.
+
+### 18xx
+* Lohengrin est un personnage de la littérature médiévale germanique, appartenant à la légende arthurienne. Son histoire, variante de la légende du chevalier au cygne, apparaît pour la première fois au tout début du xiiie siècle dans l'épopée Parzival de Wolfram von Eschenbach qui en fait le fils de Perceval et le rattache à la quête du Graal.
 
 ### 1850
 * Lohengrin ist eine romantische Oper in drei Akten des deutschen Komponisten Richard Wagner. Sie spielt vor einem historischen Hintergrund (Brabant in der ersten Hälfte des 10. Jahrhunderts). Die Uraufführung fand am 28. August 1850 im Großherzoglichen Hoftheater in Weimar unter der Leitung von Franz Liszt statt, die Titelpartie sang Karl Beck. Das vom Komponisten verfasste Libretto basiert auf dem Sagenkreis um Lohengrin und Elsa, der in verschiedenen Fassungen überliefert ist.
@@ -142,10 +146,17 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 
   _„Ob Ost, ob West, das gelte allen gleich. Was deutsches Land ist, stelle Kampfesscharen.
 Dann schmäht wohl niemand mehr das deutsche Reich.“_
+
+### 1845-1886
+* **Louis II de Bavière** (en allemand Ludwig II.), né **Louis Othon Frédéric Guillaume de Wittelsbach** (Ludwig Otto Friedrich Wilhelm von Wittelsbach) le 25 août 1845 à Munich et mort le 13 juin 1886 dans le lac de Starnberg, est le quatrième roi de Bavière, régnant de 1864 à 1886. Il est également comte palatin, duc en Bavière et duc de Franconie et de Souabe.
+* Fils aîné de Maximilien II de Bavière et de son épouse Marie de Hohenzollern, il est un personnage excentrique dont l'héritage est étroitement lié à l'histoire de l'art et de l'architecture. Il commande notamment la construction de plusieurs châteaux et palais d’envergure, dont le plus célèbre est celui de Neuschwanstein ; il est également le mécène du compositeur Richard Wagner.
   
 ### 1618-48
 * Versuch einens Tourismus Booms in ferne Länder 
 
+### 1203-1205
+* La Chanson des Nibelungen (en allemand : Nibelungenlied) est une épopée médiévale en moyen haut allemand composée au xiiie siècle. La Chanson des Nibelungen est la version originale germanique d'une légende également attestée en Scandinavie par des contes danois ou islandais. Redécouverte en Allemagne au xviiie siècle, elle y a été considérée durant deux siècles comme une épopée nationale décrivant la construction du pays.
+  
 ### 1200 Niebelungen
 * Das Nibelungenlied ist ein mittelalterliches Heldenepos. Der heute bekannte Text wurde zu Beginn des 13. Jahrhunderts auf Mittelhochdeutsch niedergeschrieben.[1] Der zur Nibelungensage gehörende Stoff ist jedoch wesentlich älter.
 * Das Nibelungenlied galt im 19. und 20. Jahrhundert als Nationalepos der Deutschen, wobei Siegfried der Drachentöter als deutscher Nationalheld angesehen wurde.
