@@ -16,7 +16,7 @@ Schwaben im Ausland , historically
 
 ### ibm 
 
-### Colonia dignidad (don’t be evil)
+
 
 ### DDR
 
@@ -121,6 +121,9 @@ Gary Kildall
 ### 1961 The Beach Boys
 * The Beach Boys were an American rock band formed in Hawthorne, California, in 1961.
 
+### 1961 Colonia dignidad (don’t be evil)
+* Colonia Dignidad (Spanish pronunciation: [koˈlonja ðiɣniˈðað]; lit. 'Dignity Colony') was an isolated colony established in post-World War II Chile by emigrant Germans which became notorious for the internment, torture, and murder of dissidents during the military dictatorship of General Augusto Pinochet in the 1970s while under the leadership of German emigrant preacher Paul Schäfer.[2] Colonia Dignidad has been described as a "state within a state".
+  
 ### 1945
 
 <hr/>
