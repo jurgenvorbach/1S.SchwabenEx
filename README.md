@@ -102,11 +102,17 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
 Larry Page
 Sergey Brin
 
+### 1997 Versace, Gianni , Jul 15
+* Giovanni Maria "Gianni" Versace (Italian: [dʒoˈvanni maˈriːa ˈdʒanni verˈsaːtʃe];[a] 2 December 1946 – 15 July 1997) was an Italian fashion designer and businessman.
+
 
 ### 1996 Nov ASEL
 
 ### 1996 Germania
 * 30% der Ingenieure freigesetzt, gute Zeiten schlechte Zeiten
+
+### 1980 Lennon, John
+* John Winston Ono Lennon[nb 1] (born John Winston Lennon; 9 October 1940 – 8 December 1980) was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history.
 
 ### 1979 Dino Ferrari Grand Prix
 * The 1979 Dino Ferrari Grand Prix was a non-championship Formula One motor race held at the Autodromo Dino Ferrari, Imola on 16 September 1979.
