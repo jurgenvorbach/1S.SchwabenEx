@@ -203,6 +203,13 @@ littéraires	Parzival (1210) de Wolfram von Eschenbach
 ### 2500-2400BC Ra
 * Ra (/rɑː/; Ancient Egyptian: 𓂋𓐰𓂝𓇳, romanized: rꜥ; also transliterated rꜥw, pronounced [ˈɾiːʕuw] ⓘ; cuneiform: 𒊑𒀀 ri-a or 𒊑𒅀ri-ia; Phoenician: 𐤓𐤏,[4] romanized: rʿ) or Re (Coptic: ⲣⲏ, romanized: Rē) was the ancient Egyptian deity of the Sun. By the Fifth Dynasty, in the 25th and 24th centuries BC, Ra had become one of the most important gods in ancient Egyptian religion, identified primarily with the noon-day Sun. Ra ruled in all parts of the created world: the sky, the Earth, and the Duat (underworld).[5] He was believed to have ruled as the second pharaoh of Ancient Egypt, succeeding Ptah.[6] He was the god of the Sun, order, kings and the sky.
 
+### 3100BC Narmer 
+* Narmer (Ancient Egyptian: nꜥr-mr, may mean "painful catfish", "stinging catfish", "harsh catfish", or "fierce catfish"; fl. c. 3100 BC) was an ancient Egyptian king of the Early Dynastic Period, whose reign began at the end of the 4th millennium BC. He is believed to have been the successor to the Protodynastic king Ka. Many scholars consider him the unifier of Egypt and founder of the First Dynasty, and in turn the first king of a unified Egypt. He also had a prominently noticeable presence in Canaan, compared to his predecessors and successors. Neithhotep is thought to be his queen consort or his daughter.
+
+
+
+
+
 ### Babylon Tower 
 * The biblical story of the Tower of Babel[a] is an origin myth and parable recorded in Genesis 11 (chapter 11 of the Book of Genesis) meant to explain the existence of different languages and cultures.
  - According to the story, a united human race speaking a single language migrates to Shinar (Lower Mesopotamia),[b] where they agree to build a great city with a tower that would reach the sky. Yahweh, observing these efforts and remarking on humanity's power in unity, confounds their speech so that they can no longer understand each other and scatters them around the world, leaving the city unfinished.
