@@ -203,6 +203,20 @@ littéraires	Parzival (1210) de Wolfram von Eschenbach
 ### 2500-2400BC Ra
 * Ra (/rɑː/; Ancient Egyptian: 𓂋𓐰𓂝𓇳, romanized: rꜥ; also transliterated rꜥw, pronounced [ˈɾiːʕuw] ⓘ; cuneiform: 𒊑𒀀 ri-a or 𒊑𒅀ri-ia; Phoenician: 𐤓𐤏,[4] romanized: rʿ) or Re (Coptic: ⲣⲏ, romanized: Rē) was the ancient Egyptian deity of the Sun. By the Fifth Dynasty, in the 25th and 24th centuries BC, Ra had become one of the most important gods in ancient Egyptian religion, identified primarily with the noon-day Sun. Ra ruled in all parts of the created world: the sky, the Earth, and the Duat (underworld).[5] He was believed to have ruled as the second pharaoh of Ancient Egypt, succeeding Ptah.[6] He was the god of the Sun, order, kings and the sky.
 
+### …
+
+### 2920 Semerkhet
+* Semerkhet is the Horus name of an early Egyptian king who ruled during the First Dynasty. This ruler became known through a tragic legend handed down by the historian Manetho, who reported that a calamity of some sort occurred during Semerkhet's reign. The archaeological records seem to support the view that Semerkhet had a difficult time as king and some early archaeologists questioned the legitimacy of Semerkhet's succession to the Egyptian throne.
+  
+### 2930 Anedjib
+* Anedjib, more correctly Adjib and also known as Hor-Anedjib, Hor-Adjib, Anezib and Azib, is the Horus name of an early Egyptian king who ruled during the 1st Dynasty.
+  
+### 29(70) Den
+* Den, also known as Hor-Den, Dewen, and Udimu, was the Horus name of a king of the Early Dynastic Period who ruled during the First Dynasty of Egypt. He is the best archaeologically-attested ruler of this period, credited with bringing prosperity to his realm.
+
+### 2965BC Merneith
+* Merneith (also written Merit-neith and Meryt-Neith; died c. 2950 BC) was a consort and a regent of Ancient Egypt during the First Dynasty.
+
 ### 2980BC Djet
 * Djet, also known as Wadjet, Wadj, Zet, and Uadji (in Greek possibly the pharaoh known as Uenephes or possibly Atothis; fl. c. 2980 BC), was the fourth pharaoh of the First Dynasty, successor of Djer. Djet's Horus name means "Horus Cobra"[3] or "Serpent of Horus".
   
