@@ -203,6 +203,16 @@ littéraires	Parzival (1210) de Wolfram von Eschenbach
 ### 2500-2400BC Ra
 * Ra (/rɑː/; Ancient Egyptian: 𓂋𓐰𓂝𓇳, romanized: rꜥ; also transliterated rꜥw, pronounced [ˈɾiːʕuw] ⓘ; cuneiform: 𒊑𒀀 ri-a or 𒊑𒅀ri-ia; Phoenician: 𐤓𐤏,[4] romanized: rʿ) or Re (Coptic: ⲣⲏ, romanized: Rē) was the ancient Egyptian deity of the Sun. By the Fifth Dynasty, in the 25th and 24th centuries BC, Ra had become one of the most important gods in ancient Egyptian religion, identified primarily with the noon-day Sun. Ra ruled in all parts of the created world: the sky, the Earth, and the Duat (underworld).[5] He was believed to have ruled as the second pharaoh of Ancient Egypt, succeeding Ptah.[6] He was the god of the Sun, order, kings and the sky.
 
+### 2980BC Djet
+* Djet, also known as Wadjet, Wadj, Zet, and Uadji (in Greek possibly the pharaoh known as Uenephes or possibly Atothis; fl. c. 2980 BC), was the fourth pharaoh of the First Dynasty, successor of Djer. Djet's Horus name means "Horus Cobra"[3] or "Serpent of Horus".
+  
+### 3000BC Djer
+* Djer (also Zer or Sekhty; fl. c. 3000 BC)[1] is considered the third pharaoh of the First Dynasty of ancient Egypt in current Egyptology. He lived around the mid 31st century BC[2] and reigned for about 40 years. A mummified forearm of Djer or his wife was discovered by Egyptologist Flinders Petrie,[3] but was discarded by Émile Brugsch.
+
+### 3085BC Hor-Aha
+* Hor-Aha (or Aha or Horus Aha; fl. c. 3085 BC)[2] is considered the second pharaoh of the First Dynasty of Egypt by most Egyptologists,[a] while others consider him the first one and corresponding to Menes. He lived around the 31st century BC and is thought to have had a long reign.
+
+
 ### 3100BC Narmer 
 * Narmer (Ancient Egyptian: nꜥr-mr, may mean "painful catfish", "stinging catfish", "harsh catfish", or "fierce catfish"; fl. c. 3100 BC) was an ancient Egyptian king of the Early Dynastic Period, whose reign began at the end of the 4th millennium BC. He is believed to have been the successor to the Protodynastic king Ka. Many scholars consider him the unifier of Egypt and founder of the First Dynasty, and in turn the first king of a unified Egypt. He also had a prominently noticeable presence in Canaan, compared to his predecessors and successors. Neithhotep is thought to be his queen consort or his daughter.
 
