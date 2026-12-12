@@ -28,7 +28,7 @@ Schwaben im Ausland , historically
 ### 2018 (Sep 06) Cranberries, Dolores Mary Eileen O'Riordan 
 *   Dolores Mary Eileen O'Riordan (/oʊˈrɪərdən/ oh-REER-dən; 6 September 1971 – 15 January 2018)
 * 
-### 2018 Italia 
+### 2018 (Aug 14) Italia 
 * Ponte Morandi (English: Morandi Bridge), officially Viadotto Polcevera (English: Polcevera Viaduct),[1] was a road viaduct in Genoa, Liguria, Italy, constructed between 1963 and 1967 along the A10 motorway over the Polcevera River, from which it derived its official name. It connected Genoa's Sampierdarena and Cornigliano districts across the Polcevera Valley. The bridge was widely called "Ponte Morandi" after its structural designer, engineer Riccardo Morandi.
 * On 14 August 2018, a 210-metre (690 ft) section of the viaduct collapsed during a rainstorm, resulting in the deaths of 43 people. The collapse led to a year-long state of emergency in the Liguria region, extensive analysis of the structural failure,[3] and widely varying assignment of responsibility.
 * The remains of the original bridge were demolished in June 2019. The replacement bridge, the Genoa-Saint George Bridge was inaugurated a year later.
@@ -97,12 +97,12 @@ Es war eine tödliche Umweltkatastrophe von gigantischem Ausmaß, die Bilder gin
  * _bosch hilft sofort:_
  * On 26 December 2004, at 07:58:53 local time (UTC+7), a Mw 9.2–9.3 earthquake struck with its epicenter off the west coast of Aceh, in northern Sumatra, Indonesia. The undersea megathrust earthquake, known in the scientific community as the Sumatra–Andaman earthquake, was caused by a rupture along the fault boundary between the Burma plate and the Indian plate, and reached a maximum Mercalli intensity of IX in some areas.
 
-### 1998 google ,September 4
+### 1998 (Sep 04) google
 * Founders
 Larry Page
 Sergey Brin
 
-### 1997 Versace, Gianni , Jul 15
+### 1997 (Jul 15) Versace, Gianni
 * Giovanni Maria "Gianni" Versace (Italian: [dʒoˈvanni maˈriːa ˈdʒanni verˈsaːtʃe];[a] 2 December 1946 – 15 July 1997) was an Italian fashion designer and businessman.
 
 
@@ -111,7 +111,7 @@ Sergey Brin
 ### 1996 Germania
 * 30% der Ingenieure freigesetzt, gute Zeiten schlechte Zeiten
 
-### 1980 Lennon, John
+### 1980 (Dez 08) Lennon, John
 * John Winston Ono Lennon[nb 1] (born John Winston Lennon; 9 October 1940 – 8 December 1980) was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history.
 
 ### 1979 Dino Ferrari Grand Prix
