@@ -166,6 +166,10 @@ Gary Kildall
   _„Ob Ost, ob West, das gelte allen gleich. Was deutsches Land ist, stelle Kampfesscharen.
 Dann schmäht wohl niemand mehr das deutsche Reich.“_
 
+### 1846 Jasper Newton Daniel, Sep 5
+* **Jasper Newton Daniel**, dit Jack Daniel, né le 5 septembre 1846 à **Lynchburg** et mort dans cette même ville le 10 octobre 1911, est un distillateur américain et le fondateur de la distillerie de Tennessee whiskey **Jack Daniel's**.
+
+
 ### 1845-1886
 * **Louis II de Bavière** (en allemand Ludwig II.), né **Louis Othon Frédéric Guillaume de Wittelsbach** (Ludwig Otto Friedrich Wilhelm von Wittelsbach) le 25 août 1845 à Munich et mort le 13 juin 1886 dans le lac de Starnberg, est le quatrième roi de Bavière, régnant de 1864 à 1886. Il est également comte palatin, duc en Bavière et duc de Franconie et de Souabe.
 * Fils aîné de Maximilien II de Bavière et de son épouse Marie de Hohenzollern, il est un personnage excentrique dont l'héritage est étroitement lié à l'histoire de l'art et de l'architecture. Il commande notamment la construction de plusieurs châteaux et palais d’envergure, dont le plus célèbre est celui de Neuschwanstein ; il est également le mécène du compositeur Richard Wagner.
