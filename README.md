@@ -114,6 +114,11 @@ Sergey Brin
 ### 1980 (Dez 08) Lennon, John
 * John Winston Ono Lennon[nb 1] (born John Winston Lennon; 9 October 1940 – 8 December 1980) was an English musician, songwriter and activist. He gained global fame as the founder of the Beatles, in which he was the co-lead vocalist and played rhythm guitar, later adopting lead and bass guitar, keyboards and other instruments. Lennon's songwriting partnership with Paul McCartney remains the most successful in history.
 
+### 1988 (Aug 28) Rammstein 
+* Le 28 août 1988, trois appareils de la patrouille nationale italienne des **Frecce Tricolori** se heurtent en vol lors de la fête aérienne donnée sur la base américaine de Ramstein, située près de Kaiserslautern en Rhénanie-Palatinat, en Allemagne de l'Ouest. L'accident se produit à la suite d'une figure spectaculaire appelée le « Cœur transpercé ».
+
+
+
 ### 1979 Dino Ferrari Grand Prix
 * The 1979 Dino Ferrari Grand Prix was a non-championship Formula One motor race held at the Autodromo Dino Ferrari, Imola on 16 September 1979.
 
