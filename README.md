@@ -164,6 +164,30 @@ Gary Kildall
 * Parsifal dont la première représentation eut lieu en en 1882.
 * Parsifal est un « festival scénique sacré » (en allemand : Bühnenweihfestspiel, selon l'appellation de Wagner) en trois actes de Richard Wagner créé le 26 juillet 1882[1] lors du second festival de Bayreuth. Il se fonde sur Perceval ou le Conte du Graal de Chrétien de Troyes ainsi que l’épopée médiévale Parzival de Wolfram von Eschenbach.
 
+### 1860
+* Brüder trinkt, Brüder trinkt
+
+<code>
+
+Weil’s im Glase lockend blinkt
+Die des Lebens sich nicht freu’n
+werden es dereinst bereu’n
+Wenn daher das Alter schwebt
+Dass sie ganz umsonst gelebt.
+
+Gleich darauf intoniert dann der Chor unser Lied mit einer kleinen Abweichung in der dritten Zeile:
+
+Nach Hause gehn wir nicht
+Nach Hause gehn wir nicht
+Nach Hause gehn wir lange nicht
+Ca Ca lange nicht
+Nach Hause gehn wir nicht
+
+Im Jahr darauf (1861) erscheinen die „Jugenderinnerungen“ von Hermann Hersch mit dieser Passage auf S. 16/17
+
+</code>
+
+
 ### 18xx Lohengrin
 * Lohengrin est un personnage de la littérature médiévale germanique, appartenant à la légende arthurienne. Son histoire, variante de la légende du chevalier au cygne, apparaît pour la première fois au tout début du xiiie siècle dans l'épopée Parzival de Wolfram von Eschenbach qui en fait le fils de Perceval et le rattache à la quête du Graal.
 
