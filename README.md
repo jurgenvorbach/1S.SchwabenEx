@@ -10,6 +10,15 @@ Schwaben im Ausland , historically
 <hr/>
 
 
+Schwäbisch (Klaus-Dieter Schmid):
+
+Mr schreibt's Johr 50 v. Chr. 'S ganze Ländle isch von de Römer bsetzt... 'S ganze Ländle? Ha noe! En kloener Flecka, en dem laudr Dickschädel wohnat, hört [or: hert] et uf, dene Reigschmeckte Mores zom lehra. Ond se hend koe leichts Leba, dia Legionär, wo en de befeschtigte Lager Babaorum, Aquarium, Laudanum ond Kleinbonum hockat...
+
+
+
+
+
+
 ## AH
 
 
@@ -239,6 +248,43 @@ littéraires	Parzival (1210) de Wolfram von Eschenbach
 = ===== ===== ===== ===== ===== <AC 0000 BC> ===== ===== ===== ===== ===== =
 
 ## BC
+
+
+### 0050BC
+
+Französisch (René Goscinny):
+
+Nous sommes en 50 avant Jésus-Christ. Toute la Gaule est occupée par les Romains. Toute? Non! Un village peuplé d'irréductibles Gaulois résiste encore et toujours à l'envahisseur. Et la vie n'est pas facile pour les garnisons de légionnaires romains des camps retranchés de Babaorum, Aquarium, Laudanum et Petitbonum...
+
+Deutsch (übersetzt von Gudrun Penndorf):
+
+Wir befinden uns im Jahre 50 v.Chr. Ganz Gallien ist von den Römern besetzt... Ganz Gallien? Nein! Ein von unbeugsamen Galliern bevölkertes Dorf hört nicht auf, dem Eindringling Widerstand zu leisten. Und das Leben ist nicht leicht für die römischen Legionäre, die als Besatzung in den befestigten Lagern Babaorum, Aquarium, Laudanum und Kleinbonum liegen...
+
+Hamburgisch (Hartmut Cyriacks, Peter Nissen & Dr. Reinhard Goltz):
+
+Wir schreim das Jah 50 voer Kristi. Ganz Gallien is inne Hant vonnie Römer... Ganz Gallien? Nee! Da giepas ein Dorf mit steifnackige Feffersäcke, die ümmer noch Sperenzien machn un sich vonne Quiddjes nich unnerkriegn lassn. Unnas Lehm is kein Zuckerschleckn nich füer die römischn Legonehre, die innie Kasern von Wandsbaccus, Harfestum, Altonum un Lurupum auf Possn stehn...
+
+Münchnerisch (Udo Wachtveitl & Carl-Ludwig Reichert):
+
+Mia schreim as Joa fuchzge voa unsara krisdlichn Zeit. De Rema ham se ganz Gallien untan Nagl grissn. Ganz Gallien? Awa fei wiakli ned! Oa winzigs Doaf hoid ganz aloa tabfa dageng und gibd ums Varegga ned auf. Do wona nemli lauta schneidige Gallia, de no dazua ziemli schdur san. Und de remischn Soidadn, de wo ois Besazza in de Kaserna vo Linxrum, Rechtsrum, Rundumadum und Aquarium (heizdog Schwabing, Trudering, Sendling, Pasing) hausn, hom desweng a sauschwars Lem.
+
+Kölsch (Volker Gröbe):
+
+Mer schrieven et Johr 50 v. Chr. Janz Jallie es vun de Römer besatz... Janz Jallie? Enä! Ei Dörp, en däm widderbööschtije un kurascheete Jallier levve, weed nit mööd, denne Römer de Steen zo beede. Un et Levve es nit leich för de römische Lejionäre, die en de Kaserne Babaorum, Aquarium, Laudanum un Kleinbonum lijje...
+
+Hessisch (Jürgen Leber):
+
+Im Jahre fuffzisch vorm Herrgott habbe die Römer schon des ganze Gallie uffgemischt... Des ganze Gallie? Naa! E klaa Kaff hört net uff, sich mit dene Babbsäck zu bummbe. Un des Lebe iss net afach für die römische Soldaade, die wo als die Besatzung in dene Lager Babbadorum, Brimborium, Labbedrum un Klaabembelum hocke...
+
+Schwäbisch (Klaus-Dieter Schmid):
+
+Mr schreibt's Johr 50 v. Chr. 'S ganze Ländle isch von de Römer bsetzt... 'S ganze Ländle? Ha noe! En kloener Flecka, en dem laudr Dickschädel wohnat, hört [or: hert] et uf, dene Reigschmeckte Mores zom lehra. Ond se hend koe leichts Leba, dia Legionär, wo en de befeschtigte Lager Babaorum, Aquarium, Laudanum ond Kleinbonum hockat...
+
+Schwiizer-Tütsch (Schweizer Deutsch von Hansruedi Lerch):
+
+Mir befinded öis im Jaar füfzg vor Chrischtus. Ganz Gallie isch vo de Röömer bsetzt. Ganz Gallie? Naai! Eis vo unbüügsame Gallier bevölkerets Döörfli hört nüd uuf, de Iidringling Widerstand z'leischte. Und s' Läbe isch nüd liecht für di röömische Legionäär, wo als Bsatzig i de befeschtigte lager vo Babaorum, Aquarium, Laudanum und Kleinbonum ligged.
+
+
 
 ### 1332BC Tutankhamun
 * Tutankhamun[a] or Tutankhamen[b] (Ancient Egyptian: twt-ꜥnḫ-jmn; c. 1332 BC - c. 1323 BC), born Tutankhaten, was the third to last pharaoh of the 18th Dynasty of ancient Egypt, who ruled from around 1332 - 1323 BC, dying around the age of 19. His administration implemented the restoration of traditional polytheistic form of ancient Egyptian religion, undoing a previous shift to the religion known as Atenism. Tutankhamun's tomb door proclaims his devotion to the ancient Egyptian gods.
